@@ -4,16 +4,16 @@
 <p align="center">
   <img src="./images/banner-800x200.png">
 </p>
-<h1 align="center">Web Developer making the Internet a more functional & aesthetic place.</h1>
+<!-- <h1 align="center">Web Developer making the Internet a more functional & aesthetic place.</h1> -->
 <!--using <p> provides space between children, and using <div> doesn't-->
 <p style="float:left" align="center">
 <!--  e.g. badge/LABEL-COLOR?style=STYLETYPE&logo=ICON&logoColor=COLOR -->
-  <img src="https://img.shields.io/badge/HTML5-20232A?style=for-the-badge&logo=html5&logoColor=orange">
+  <!-- <img src="https://img.shields.io/badge/HTML5-20232A?style=for-the-badge&logo=html5&logoColor=orange">
   <img src="https://img.shields.io/badge/CSS3-20232A?style=for-the-badge&logo=css3&logoColor=blue">
   <img src="https://img.shields.io/badge/JavaScript-20232A?style=for-the-badge&logo=javascript&logoColor=yellow">
   <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB">
   <img src="https://img.shields.io/badge/Styled Components-20232A?style=for-the-badge&logo=styled-components">
-  <img src="https://img.shields.io/badge/SCSS-20232A?style=for-the-badge&logo=sass&logoColor=E22E5D">
+  <img src="https://img.shields.io/badge/SCSS-20232A?style=for-the-badge&logo=sass&logoColor=E22E5D"> -->
 <!--   <img src="https://img.shields.io/badge/Java-20232A?style=for-the-badge&logo=java&logoColor=red"> -->
 
 <!--   <img src="https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white"> -->
